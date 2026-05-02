@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login\Register</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/4c0f22851f.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="pic.jpg" >
+</head>
+<body>
+    <!--header section-->
+<header>
+    <div id="navbar">
+        <img src="Images/logo.png">
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="booking.html">My Bookings</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<div class="auth-page">
+    <div class="auth-container">
+
+        <!-- LOGIN -->
+        <form id="loginForm">
+            <h1>Login</h1>
+
+            <div class="input-box">
+                <input id="login-username" type="text" placeholder="Username">
+            </div>
+
+            <div class="input-box">
+                <input id="login-password" type="password" placeholder="Password">
+            </div>
+
+            <button class="btn">Login</button>
+
+            <div class="switch-text">
+                Don't have an account?
+                <span id="showRegister">Register</span>
+            </div>
+        </form>
+
+        <!-- REGISTER -->
+        <form id="registerForm" style="display:none;">
+            <h1>Register</h1>
+
+            <div class="input-box">
+                <input id="register-username" type="text" placeholder="Username">
+            </div>
+
+            <div class="input-box">
+                <input id="register-email" type="email" placeholder="Email">
+            </div>
+
+            <div class="input-box">
+                <input id="register-password" type="password" placeholder="Password">
+            </div>
+
+            <button class="btn">Register</button>
+
+            <div class="switch-text">
+                Already have an account?
+                <span id="showLogin">Login</span>
+            </div>
+        </form>
+
+    </div>
+</div>
+ <!--Footer Section-->
+<footer id="footer">
+    <p>Consider every day a chance to gain a new experience</p>
+ </footer>
+ <script src="login.js"></script>
+</body>
+</html>

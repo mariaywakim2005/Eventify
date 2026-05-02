@@ -1,0 +1,500 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f5f7fb;
+    color: #1f2a44;
+}
+
+/* =========================
+   LAYOUT CONTAINERS
+========================= */
+
+.page-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+}
+
+#navbar img {
+    height: 55px;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+#navbar ul li  {
+    padding: 10px;
+}
+#navbar ul li a {
+    text-decoration: none;
+    color: #1f2a44;
+    font-weight: 600;
+}
+
+#navbar ul li a:hover {
+    color: #4a90e2;
+}
+
+/* =========================
+   HERO
+========================= */
+
+
+#main {
+    height: 78vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background: linear-gradient(
+        rgba(245, 247, 251, 0.9),
+        rgba(245, 247, 251, 0.9)
+    );
+}
+
+/* HERO TEXT */
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #1f2a44;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+/* SUBTITLE */
+.hero-subtitle {
+    font-size: 1.3rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+.hero-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #4a90e2;
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    margin-top: 20px;
+}
+
+.hero-btn:hover {
+    background: #357abd;
+    transform: translateY(-2px);
+}
+
+#title{
+    padding-top:40px;
+    padding-bottom: 20px;
+    text-align: center;
+    font-size:  30px;
+
+}
+
+/* =========================
+   CATEGORIES
+========================= */
+
+#categories {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 30px;
+}
+
+#categories a {
+    text-decoration: none;
+    color: #1f2a44;
+    font-weight: bold;
+    border-bottom: 2px solid transparent;
+}
+
+#categories a:hover {
+    border-bottom: 2px solid #4a90e2;
+}
+#arts,
+#education,
+#activities {
+    padding: 20px 40px;
+}
+/* =========================
+   EVENTS GRID
+========================= */
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding:30px;
+}
+
+/* EVENT CARD */
+.box {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+.box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* TEXT INSIDE CARD */
+.product-text {
+    padding: 15px;
+    text-align: center;
+}
+
+.product-text h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.product-text p {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.product-text span {
+    display: block;
+    margin: 10px 0;
+    color: #4a90e2;
+    font-weight: bold;
+}
+
+/* BUTTON */
+.register-btn {
+    padding: 8px 14px;
+    border: none;
+    background: #1f2a44;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.register-btn:hover {
+    background: #4a90e2;
+}
+
+/* =========================
+   SCROLL SECTION (optional)
+========================= */
+
+.scroll-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.scroll-container .box {
+    min-width: 250px;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+.heading {
+    text-align: center;
+    margin: 30px 0 10px;
+}
+
+.heading h3 {
+    font-size: 1.6rem;
+}
+
+/* =========================
+   BOOKING PAGE LAYOUT
+========================= */
+
+.checkoutLayout {
+    display: grid;
+    grid-template-columns: 1.0fr 0.9fr;
+    gap: 30px;
+    align-items: start;
+    
+}
+
+/* LEFT SIDE */
+.returnCart {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin: 20px;
+}
+
+.returnCart h1 {
+    margin-bottom: 20px;
+}
+
+/* BOOKING ITEM */
+.list .item {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 15px;
+    border-radius: 12px;
+    background: #f9fbff;
+}
+
+.list .item img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.list .info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.list .name {
+    font-weight: 600;
+}
+
+.list .price {
+    color: #4a90e2;
+    font-weight: bold;
+}
+
+/* RIGHT SIDE */
+.checkoutLayout .right {
+    background: linear-gradient(180deg, #4a90e2, #357abd);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    position: sticky;
+    top: 20px;
+    margin:20px;
+}
+
+/* FORM */
+.checkoutLayout .form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.checkoutLayout .form input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* SUMMARY */
+.return {
+    background: rgba(255,255,255,0.15);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.return .row {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+}
+
+.return .total {
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 10px;
+    font-weight: bold;
+}
+
+/* BUTTON */
+.checkoutBtn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #1f2a44;
+    color: white;
+    cursor: pointer;
+}
+
+.checkoutBtn:hover {
+    background: #0f172a;
+}
+
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+/* buttons */
+.qty-btn {
+    width: 20px;
+    height: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #1f2a44;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.qty-btn:hover {
+    background: #4a90e2;
+    transform: scale(1.05);
+}
+
+/* number */
+#qty {
+    font-size: 16px;
+    font-weight: 600;
+    min-width: 20px;
+    text-align: center;
+}
+/* =========================
+   AUTH PAGE (SIMPLE VERSION)
+========================= */
+
+.auth-page {
+    min-height: 78vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f7fb;
+    padding: 30px;
+}
+
+/* CARD */
+.auth-container {
+    width: 500px;
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* TITLE */
+.auth-container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1f2a44;
+}
+
+/* INPUT */
+.input-box {
+    margin-bottom: 15px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: #f9fbff;
+    outline: none;
+}
+
+/* BUTTON */
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #4a90e2;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #357abd;
+}
+
+/* SWITCH TEXT */
+.switch-text {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.switch-text span {
+    color: #4a90e2;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+#footer {
+    margin-top: auto;
+    background: #1f2a44;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .checkoutLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkoutLayout .right {
+        position: static;
+    }
+}

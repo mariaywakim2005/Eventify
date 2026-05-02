@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | Eventify</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div id="navbar">
+        <img src="Images/logo.png">
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="booking.html">My Bookings</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- PAGE CONTAINER -->
+<div class="container">
+
+   
+    <div class="checkoutLayout">
+
+        <!-- LEFT SIDE -->
+        <div class="returnCart">
+
+            <h1>Your Selected Event</h1>
+
+            <div class="list"></div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="right">
+
+            <h2>Booking Details</h2>
+
+            <div class="form">
+                <input id="name" type="text" placeholder="Full Name">
+                <input id="phone" type="text" placeholder="Phone">
+                <input id="email" type="text" placeholder="Email">
+            </div>
+
+<div class="return">
+    <div class="row">
+        <div>Ticket Price</div>
+        <div id="ticketPrice">$35</div>
+    </div>
+
+    <div class="row">
+        <div>Fees</div>
+        <div id="fees">$5</div>
+    </div>
+
+    <div class="row total">
+        <div>Total</div>
+        <div id="total">$40</div>
+    </div>
+</div>
+
+            <button class="checkoutBtn">Confirm Booking</button>
+        </div>
+
+    </div>
+
+</div>
+<footer id="footer">
+    <p>Consider every day a chance to gain a new experience</p>
+ </footer>
+<script src="booking.js"></script>
+</body>
+</html>
